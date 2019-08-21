@@ -60,8 +60,8 @@ https://docs.aws.amazon.com/ko_kr/AmazonS3/latest/dev/example-walkthroughs-manag
             "s3:PutObject"
          ],
          "Resource": [
-            "arn:aws:s3:::storagebucket/*"
-            "arn:aws:s3:::backupbucket/*"
+            "arn:aws:s3:::examplebucket/*"
+            "arn:aws:s3:::examplebucket2/*"
          ]
       }
    ]
