@@ -54,7 +54,7 @@ ecs-cli configure profile --access-key AWS_ACCESS_KEY_ID--secret-key AWS_SECRET_
 
 ## 4. Create a Cluster and Configure the Security Group
 
-### 4.1. Create an Amazon ECS cluster with the **ecs-cli** up command
+### 4.1. Create an Amazon ECS cluster with the ecs-cli up command
 ```
 ecs-cli up --cluster-config tutorial --ecs-profile tutorial-profile
 ```
