@@ -26,3 +26,16 @@ aws iam --region us-west-2 create-role --role-name ecsTaskExecutionRole --assume
 ```
 aws iam --region us-west-2 attach-role-policy --role-name ecsTaskExecutionRole --policy-arn arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy
 ```
+
+2 Installing the Amazon ECS CLI
+https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ECS_CLI_installation.html
+
+2.1 Download the Amazon ECS CLI
+```
+sudo curl -o /usr/local/bin/ecs-cli https://amazon-ecs-cli.s3.amazonaws.com/ecs-cli-linux-amd64-latest
+```
+
+2.2 Apply Execute Permissions to the Binary
+```
+sudo chmod +x /usr/local/bin/ecs-cli
+```
