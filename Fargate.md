@@ -49,7 +49,7 @@ ecs-cli configure --cluster tutorial --default-launch-type FARGATE --config-name
 
 ### 3.2. Create a CLI profile using your access key and secret key
 ```
-ecs-cli configure profile --access-key **AWS_ACCESS_KEY_ID** --secret-key **AWS_SECRET_ACCESS_KEY** --profile-name tutorial-profile
+ecs-cli configure profile --access-key AWS_ACCESS_KEY_ID--secret-key AWS_SECRET_ACCESS_KEY --profile-name tutorial-profile
 ```
 
 ## 4. Create a Cluster and Configure the Security Group
@@ -66,4 +66,4 @@ aws ec2 describe-security-groups --filters Name=vpc-id,Values=VPC_ID --region us
 ```
 
 ### 4.3. Using AWS CLI, add a security group rule to allow inbound access on port 80
-aws ec2 authorize-security-group-ingress --group-id **security_group_id** --protocol tcp --port 80 --cidr 0.0.0.0/0 --region us-west-2
+aws ec2 authorize-security-group-ingress --group-id security_group_id --protocol tcp --port 80 --cidr 0.0.0.0/0 --region us-west-2
