@@ -60,7 +60,7 @@ ecs-cli up --cluster-config tutorial --ecs-profile tutorial-profile
 ```
 ![image](https://user-images.githubusercontent.com/10592694/63404198-398abc80-c41d-11e9-926c-7b4ba207e4e2.png)
 
-### 4.2. Using the AWS CLI, retrieve the default security group ID for the VPC.
+### 4.2. Using the AWS CLI, retrieve the default security group ID for the VPC. Use the VPC ID from the previous output:
 ```
 aws ec2 describe-security-groups --filters Name=vpc-id,Values=VPC_ID --region us-west-2
 ```
