@@ -1,7 +1,7 @@
 https://docs.aws.amazon.com/ko_kr/AmazonECS/latest/developerguide/ecs-cli-tutorial-fargate.html
 
 ## 1. Create the Task Execution IAM Role
-## 1.1 Create a file named task-execution-assume-role.json with the following contents:
+### 1.1 Create a file named task-execution-assume-role.json with the following contents:
 ```
 {
   "Version": "2012-10-17",
@@ -17,12 +17,12 @@ https://docs.aws.amazon.com/ko_kr/AmazonECS/latest/developerguide/ecs-cli-tutori
   ]
 }
 ```
-## 1.2 Create the task execution role:
+### 1.2 Create the task execution role:
 ```
 aws iam --region us-west-2 create-role --role-name ecsTaskExecutionRole --assume-role-policy-document file://task-execution-assume-role.json
 ```
 
-## 1.3 Attach the task execution role policy:
+### 1.3 Attach the task execution role policy:
 ```
 aws iam --region us-west-2 attach-role-policy --role-name ecsTaskExecutionRole --policy-arn arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy
 ```
