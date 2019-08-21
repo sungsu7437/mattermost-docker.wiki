@@ -39,3 +39,15 @@ sudo curl -o /usr/local/bin/ecs-cli https://amazon-ecs-cli.s3.amazonaws.com/ecs-
 ```
 sudo chmod +x /usr/local/bin/ecs-cli
 ```
+
+## 3. Configure the Amazon ECS CLI
+
+### 3.1. Create a cluster configuration 
+```
+ecs-cli configure --cluster tutorial --default-launch-type FARGATE --config-name tutorial --region us-west-2
+```
+
+### 3.2. Create a CLI profile using your access key and secret key
+```
+ecs-cli configure profile --access-key AWS_ACCESS_KEY_ID --secret-key AWS_SECRET_ACCESS_KEY --profile-name tutorial-profile
+```
