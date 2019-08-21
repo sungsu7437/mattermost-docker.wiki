@@ -1,7 +1,7 @@
 https://docs.aws.amazon.com/ko_kr/AmazonECS/latest/developerguide/ecs-cli-tutorial-fargate.html
 
 ## 1. Create the Task Execution IAM Role
-### 1.1. Create a file named task-execution-assume-role.json with the following contents:
+### 1.1. Create a file named task-execution-assume-role.json with the following contents.
 ```
 {
   "Version": "2012-10-17",
@@ -17,12 +17,12 @@ https://docs.aws.amazon.com/ko_kr/AmazonECS/latest/developerguide/ecs-cli-tutori
   ]
 }
 ```
-### 1.2. Create the task execution role:
+### 1.2. Create the task execution role.
 ```
 aws iam --region us-west-2 create-role --role-name ecsTaskExecutionRole --assume-role-policy-document file://task-execution-assume-role.json
 ```
 
-### 1.3. Attach the task execution role policy:
+### 1.3. Attach the task execution role policy.
 ```
 aws iam --region us-west-2 attach-role-policy --role-name ecsTaskExecutionRole --policy-arn arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy
 ```
@@ -54,16 +54,16 @@ ecs-cli configure profile --access-key AWS_ACCESS_KEY_ID--secret-key AWS_SECRET_
 
 ## 4. Create a Cluster and Configure the Security Group
 
-### 4.1. Create an Amazon ECS cluster with the ecs-cli up command
+### 4.1. Create an Amazon ECS cluster with the ecs-cli up command.
 ```
 ecs-cli up --cluster-config tutorial --ecs-profile tutorial-profile
 ```
 ![image](https://user-images.githubusercontent.com/10592694/63404198-398abc80-c41d-11e9-926c-7b4ba207e4e2.png)
 
-### 4.2. Using the AWS CLI, retrieve the default security group ID for the VPC. Use the VPC ID from the previous output:
+### 4.2. Using the AWS CLI, retrieve the default security group ID for the VPC. Use the VPC ID from the previous output.
 ```
 aws ec2 describe-security-groups --filters Name=vpc-id,Values=VPC_ID --region us-west-2
 ```
 
-### 4.3. Using AWS CLI, add a security group rule to allow inbound access on port 80
+### 4.3. Using AWS CLI, add a security group rule to allow inbound access on port 80.
 aws ec2 authorize-security-group-ingress --group-id security_group_id --protocol tcp --port 80 --cidr 0.0.0.0/0 --region us-west-2
