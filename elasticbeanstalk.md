@@ -7,3 +7,9 @@ https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/command-options-general.h
 
 
 eb create test-nev -i t2.small --elb-type network
+
+
+using aws rds to save and back up the database
+
+using s3 to save the Attachments
+![image](https://user-images.githubusercontent.com/10592694/63593580-31827680-c5ef-11e9-9f8f-889f4afd0aec.png)
