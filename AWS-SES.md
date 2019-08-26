@@ -35,6 +35,10 @@ If users don't set `Account Settings > Notifications > Email notifications` as `
 
 
 ### 2.3. SITE CONFIGURATION > Notifications
-
+#### Click Enable Email Notifications as true.
 
 ![image](https://user-images.githubusercontent.com/10592694/63702638-461a7500-c862-11e9-8203-cb86bca651ef.png)
+
+#### Set Notification From Address, Notification Reply-To Address variables as verified email.
+
+![image](https://user-images.githubusercontent.com/10592694/63703768-92ff4b00-c864-11e9-8287-e319d769e3ac.png)
