@@ -55,7 +55,12 @@ If users don't set `Account Settings > Notifications > Email notifications` as `
 <img src="https://user-images.githubusercontent.com/10592694/63704831-d65ab900-c866-11e9-9902-396b7dc9a4e2.png" width="70%">
 
 ### Type your email
-![image](https://user-images.githubusercontent.com/10592694/63704894-0013e000-c867-11e9-94ac-56d33197aa90.png)
-![image](https://user-images.githubusercontent.com/10592694/63704989-2b96ca80-c867-11e9-8d14-76846d3c3534.png)
+<img src="https://user-images.githubusercontent.com/10592694/63704894-0013e000-c867-11e9-94ac-56d33197aa90.png" width="70%">
+<img src="https://user-images.githubusercontent.com/10592694/63704989-2b96ca80-c867-11e9-8d14-76846d3c3534.png" width="70%">
 
 ### Check the Email
+<img src="https://user-images.githubusercontent.com/10592694/63705055-541ec480-c867-11e9-8acc-82d8716dbabb.png" width="70%">
+
+### Change your password
+<img src="https://user-images.githubusercontent.com/10592694/63705098-6ef13900-c867-11e9-8fc9-000131b367b9.png" width="70%">
+
