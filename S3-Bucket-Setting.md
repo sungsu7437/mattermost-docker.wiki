@@ -1,17 +1,17 @@
-# Creating AWS S3, IAM User for Mattermost file storage and backup
+# Creating AWS S3, IAM User for Mattermost file storage system
 
 https://docs.aws.amazon.com/ko_kr/AmazonS3/latest/dev/example-walkthroughs-managing-access-example1.html
 
 ## 1. Create Resources (a Bucket and an IAM User) in Account A and Grant Permissions
 ### 1.1. Create Resources (a bucket and an IAM user)
-#### a. In the Amazon S3 console create two buckets for file storage and backup.
+#### a. In the Amazon S3 console create two buckets for file storage.
 <img src="https://user-images.githubusercontent.com/10592694/63423765-f6920e80-c447-11e9-94da-076b1e1985dc.png" width="50%">
 
 #### b. In the IAM console, create a user and download the credentials.
 <img src="https://user-images.githubusercontent.com/10592694/63423342-0e1cc780-c447-11e9-88c9-30a7d100f233.png" width="50%">
 
 ### 1.2. Grant Permissions.
-#### a. In the Amazon S3 console, attach the following bucket policy to each buckets (backup, files storage).
+#### a. In the Amazon S3 console, attach the following bucket policy to the bucket (files storage).
 ```
 {
    "Version": "2012-10-17",
