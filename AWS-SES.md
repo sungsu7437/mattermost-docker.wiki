@@ -5,7 +5,7 @@ We want SMTP for just password reset system, but they combined email notificatio
 
 If users don't set `Account Settings > Notifications > Email notifications` as `Never`, then email will sending events happen too much times.
 
-**So it just wastes your money**, don't use this service or set all user's config setting `Account Settings > Notifications > Email notifications` as `Never`.
+**So it just wastes your money**, don't use this service or you have to set all user's config setting `Account Settings > Notifications > Email notifications` as `Never`.
 
 <img src="https://user-images.githubusercontent.com/10592694/63701357-c55a7980-c85f-11e9-975d-24a8e5d8bb40.png" width="40%">
 <br>
