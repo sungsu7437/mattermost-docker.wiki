@@ -20,27 +20,27 @@ https://docs.aws.amazon.com/ko_kr/AmazonS3/latest/dev/example-walkthroughs-manag
          "Sid": "statement1",
          "Effect": "Allow",
          "Principal": {
-            "AWS": "arn:aws:iam::AccountA-ID:user/Dave"
+            "AWS": "arn:aws:iam::AccountA-ID:user/Your_User_Name"
          },
          "Action": [
             "s3:GetBucketLocation",
             "s3:ListBucket"
          ],
          "Resource": [
-            "arn:aws:s3:::examplebucket"
+            "arn:aws:s3:::Your_Bucket_name"
          ]
       },
       {
          "Sid": "statement2",
          "Effect": "Allow",
          "Principal": {
-            "AWS": "arn:aws:iam::AccountA-ID:user/Dave"
+            "AWS": "arn:aws:iam::AccountA-ID:user/Your_User_Name"
          },
          "Action": [
              "s3:GetObject"
          ],
          "Resource": [
-            "arn:aws:s3:::examplebucket/*"
+            "arn:aws:s3:::Your_Bucket_name/*"
          ]
       }
    ]
@@ -60,8 +60,8 @@ https://docs.aws.amazon.com/ko_kr/AmazonS3/latest/dev/example-walkthroughs-manag
             "s3:PutObject"
          ],
          "Resource": [
-            "arn:aws:s3:::examplebucket/*"
-            "arn:aws:s3:::examplebucket2/*"
+            "arn:aws:s3:::Your_Bucket_name/*"
+            "arn:aws:s3:::Your_Bucket_name2/*"
          ]
       }
    ]
