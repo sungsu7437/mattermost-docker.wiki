@@ -21,11 +21,16 @@ If users don't set `Account Settings > Notifications > Email notifications` as `
 ### 1.3. Remember SMTP Username and SMTP Password
 ![image](https://user-images.githubusercontent.com/10592694/63702187-6eee3a80-c861-11e9-8263-fbe61d2b95c5.png)
 
+### 1.4. Email Addresses > Verify a New Email Address 
+#### Verify the email to send email
+![image](https://user-images.githubusercontent.com/10592694/63703416-eb821880-c863-11e9-9cdb-3bc56c075b66.png)
+
 ## 2. Configure SMTP settings
 ### 2.1. Click System Console menu
 <img src="https://user-images.githubusercontent.com/10592694/63702264-96dd9e00-c861-11e9-905b-4d306830c7b7.png" width="40%">
 
-### 2.2. Environment > Web Server. Set `Site URL` as your URL, `Listen Address` as `:80`
+### 2.2. Environment > Web Server 
+#### Set Site URL value as `your URL`, Listen Address as `:80`
 ![image](https://user-images.githubusercontent.com/10592694/63703076-33547000-c863-11e9-9f20-5614629edd98.png)
 
 
