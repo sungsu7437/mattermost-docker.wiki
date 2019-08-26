@@ -7,15 +7,15 @@ https://docs.aws.amazon.com/ko_kr/AmazonRDS/latest/UserGuide/USER_CreatePostgreS
 ![image](https://user-images.githubusercontent.com/10592694/63659892-de771200-c7ee-11e9-8a1c-fef8a41c3dd3.png)
 
 
-### 1.2. Naming as 'mattermost' and check Auto generate a password box
+### 1.2. Naming as `mattermost` and check Auto generate a password box
 
 ![image](https://user-images.githubusercontent.com/10592694/63659914-fb134a00-c7ee-11e9-8219-b540b3a1da13.png)
 
 
-### 1.3. Click Additional configuration and fill out initial database name as 'mattermost'
+### 1.3. Click Additional configuration and fill out initial database name as `mattermost`
 
 ![image](https://user-images.githubusercontent.com/10592694/63660346-fa7bb300-c7f0-11e9-84a2-ff892f418d2f.png)
 
-### 1.4. Click `Create database` button.
+### 1.4. Click Create database button.
 
 ![image](https://user-images.githubusercontent.com/10592694/63663313-e047d200-c7fc-11e9-96ea-9ad6c32103b8.png)
