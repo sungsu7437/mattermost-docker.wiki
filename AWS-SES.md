@@ -7,10 +7,10 @@ If users don't set `Account Settings > Notifications > Email notifications` as `
 
 **So it just wastes your money**, don't use this service or set all user's config setting `Account Settings > Notifications > Email notifications` as `Never`.
 
-<img src="https://user-images.githubusercontent.com/10592694/63701357-c55a7980-c85f-11e9-975d-24a8e5d8bb40.png" width="50%">
+<img src="https://user-images.githubusercontent.com/10592694/63701357-c55a7980-c85f-11e9-975d-24a8e5d8bb40.png" width="40%">
 <br>
 
-<img src="https://user-images.githubusercontent.com/10592694/63701294-a5c35100-c85f-11e9-9b42-c75fef52c449.png" width="70%">
+<img src="https://user-images.githubusercontent.com/10592694/63702360-cb515a00-c861-11e9-8da2-9f0e7c804c38.png" width="70%">
 
 ## 1. Create SMTP Credentials
 ### 1.1. AWS SES Console > SMTP Settings > Create My SMTP Credentials
@@ -24,5 +24,5 @@ If users don't set `Account Settings > Notifications > Email notifications` as `
 ## 2. Configure SMTP settings
 ### 2.1. 
 
-<img src="https://user-images.githubusercontent.com/10592694/63702264-96dd9e00-c861-11e9-905b-4d306830c7b7.png" width="50%">
+<img src="https://user-images.githubusercontent.com/10592694/63702264-96dd9e00-c861-11e9-905b-4d306830c7b7.png" width="40%">
 
