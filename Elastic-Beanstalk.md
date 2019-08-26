@@ -94,3 +94,11 @@ eb create prod -i t2.small --elb-type network
 <img src="https://user-images.githubusercontent.com/10592694/63669989-763c2680-c816-11e9-9c15-a3ce9ba3e4f1.png" width="70%">
 
 ![image](https://user-images.githubusercontent.com/10592694/63670200-04181180-c817-11e9-8d64-27136ce2284f.png)
+
+
+## 3. Check Mattermost
+### 3.1. After few minutes, check the URL in AWS Elasticbeanstalk page
+![image](https://user-images.githubusercontent.com/10592694/63670478-c23b9b00-c817-11e9-8c71-93f64c0947fc.png)
+
+### 3.2. Create a new account
+![image](https://user-images.githubusercontent.com/10592694/63670568-0c248100-c818-11e9-8312-bdacb3064413.png)
