@@ -3,15 +3,15 @@
 https://docs.aws.amazon.com/ko_kr/AmazonRDS/latest/UserGuide/USER_CreatePostgreSQLInstance.html
 
 ## 1. Create a PostgreSQL DB instance
-
+### 1.1. In RDS > Create database page, choose Standard Create and PostgreSQL
 ![image](https://user-images.githubusercontent.com/10592694/63659892-de771200-c7ee-11e9-8a1c-fef8a41c3dd3.png)
 
 
-## 2. Naming as 'mattermost' and check Auto generate a password box
+### 1.2. Naming as 'mattermost' and check Auto generate a password box
 
 ![image](https://user-images.githubusercontent.com/10592694/63659914-fb134a00-c7ee-11e9-8219-b540b3a1da13.png)
 
 
-## 3. Click Additional configuration and fill out initial database name as 'mattermost'
+### 1.3. Click Additional configuration and fill out initial database name as 'mattermost'
 
 ![image](https://user-images.githubusercontent.com/10592694/63660346-fa7bb300-c7f0-11e9-84a2-ff892f418d2f.png)
