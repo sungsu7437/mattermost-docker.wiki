@@ -4,7 +4,7 @@ https://docs.aws.amazon.com/ko_kr/AmazonS3/latest/dev/example-walkthroughs-manag
 
 ## 1. Create Resources (a Bucket and an IAM User) in Account A and Grant Permissions
 ### 1.1. Create Resources (a bucket and an IAM user)
-#### a. In the Amazon S3 console create two buckets for file storage.
+#### a. In the Amazon S3 console create bucket for file storage system.
 <img src="https://user-images.githubusercontent.com/10592694/63423765-f6920e80-c447-11e9-94da-076b1e1985dc.png" width="50%">
 
 #### b. In the IAM console, create a user and download the credentials.
