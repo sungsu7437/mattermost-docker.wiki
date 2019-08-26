@@ -19,3 +19,9 @@ https://docs.aws.amazon.com/ko_kr/AmazonRDS/latest/UserGuide/USER_CreatePostgreS
 ### 1.4. Click Create database button.
 
 ![image](https://user-images.githubusercontent.com/10592694/63663313-e047d200-c7fc-11e9-96ea-9ad6c32103b8.png)
+
+### 1.5. Click View credential details button to check the password
+
+![image](https://user-images.githubusercontent.com/10592694/63663421-459bc300-c7fd-11e9-9c70-c488a3df37dc.png)
+
+
