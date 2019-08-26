@@ -7,7 +7,7 @@ https://docs.aws.amazon.com/ko_kr/AmazonS3/latest/dev/example-walkthroughs-manag
 #### a. In the Amazon S3 console create two buckets for file storage and backup.
 <img src="https://user-images.githubusercontent.com/10592694/63423765-f6920e80-c447-11e9-94da-076b1e1985dc.png" width="50%">
 
-#### b. In the IAM console, create a user and not down the credentials.
+#### b. In the IAM console, create a user and download the credentials.
 <img src="https://user-images.githubusercontent.com/10592694/63423342-0e1cc780-c447-11e9-88c9-30a7d100f233.png" width="50%">
 
 ### 1.2. Grant Permissions.
