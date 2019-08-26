@@ -1,7 +1,7 @@
 #  AWS Elasticbeanstalk service for mattermost.
 
 ## 1. Configuring Dockerrun.aws.json
-
+### 1.1. Setting `environment` values of Dockerrun.aws.json
 ```
 {
     "AWSEBDockerrunVersion": "2",
@@ -75,8 +75,22 @@
 
 * `MM_DRIVER_NAME` : amazons3
 * `MM_AMAZON_S3_BUCKET` : AWS S3 bucket name
-* `MM_AMAZON_S3_REGION` : AWS region
+* `MM_AMAZON_S3_REGION` : AWS S3 bucket region
+
 * `MM_AMAZON_S3_ACCESS_KEY_ID` : AWS access key id
 * `MM_AMAZON_S3_SECRET_ACCESS_KEY` : AWS secret access key
 
+## 2. Install
+### 2.1. Needs EB Cli
+https://docs.aws.amazon.com/ko_kr/elasticbeanstalk/latest/dg/eb-cli3.html
 
+### 2.2. Run following commands to run AWS Elasticbeanstalk service
+
+
+```
+eb init
+eb create prod -i t2.small --elb-type network
+```
+<img src="https://user-images.githubusercontent.com/10592694/63669989-763c2680-c816-11e9-9c15-a3ce9ba3e4f1.png" width="70%">
+
+![image](https://user-images.githubusercontent.com/10592694/63670200-04181180-c817-11e9-8d64-27136ce2284f.png)
