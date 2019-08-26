@@ -41,4 +41,4 @@ If users don't set `Account Settings > Notifications > Email notifications` as `
 
 #### Set Notification From Address, Notification Reply-To Address variables as verified email.
 
-![image](https://user-images.githubusercontent.com/10592694/63703768-92ff4b00-c864-11e9-8287-e319d769e3ac.png)
+![image](https://user-images.githubusercontent.com/10592694/63703885-d8237d00-c864-11e9-958a-4e73fc5dc040.png)
