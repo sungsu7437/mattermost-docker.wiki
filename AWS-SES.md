@@ -53,3 +53,9 @@ If users don't set `Account Settings > Notifications > Email notifications` as `
 ## 3. Checking Email Service
 ### Go to login page and click `I forgot my password` button
 <img src="https://user-images.githubusercontent.com/10592694/63704831-d65ab900-c866-11e9-9902-396b7dc9a4e2.png" width="70%">
+
+### Type your email
+![image](https://user-images.githubusercontent.com/10592694/63704894-0013e000-c867-11e9-94ac-56d33197aa90.png)
+![image](https://user-images.githubusercontent.com/10592694/63704989-2b96ca80-c867-11e9-8d14-76846d3c3534.png)
+
+### Check the Email
