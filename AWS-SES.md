@@ -44,6 +44,6 @@ If users don't set `Account Settings > Notifications > Email notifications` as `
 ![image](https://user-images.githubusercontent.com/10592694/63703885-d8237d00-c864-11e9-958a-4e73fc5dc040.png)
 
 ### 2.4. Environment > SMTP
-#### Set SMTP Server, SMTP Port, SMTP Server Username, SMTP Server Password values from AWS SES Service.
+#### Set SMTP Server, SMTP Port, SMTP Server Username, SMTP Server Password values from AWS SES Service which you created.
 ![image](https://user-images.githubusercontent.com/10592694/63704320-c8586880-c865-11e9-9233-17e9197580c5.png)
 
