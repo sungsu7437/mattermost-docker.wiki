@@ -49,3 +49,7 @@ If users don't set `Account Settings > Notifications > Email notifications` as `
 
 #### Select TLS as Connection Security and click `test connection` to check it works well.
 ![image](https://user-images.githubusercontent.com/10592694/63704620-5fbdbb80-c866-11e9-9d2d-c8be9044e468.png)
+
+## 3. Checking Email Service
+### Go to login page and click `I forgot my password` button
+<img src="https://user-images.githubusercontent.com/10592694/63704831-d65ab900-c866-11e9-9902-396b7dc9a4e2.png" width="70%">
