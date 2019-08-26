@@ -32,5 +32,6 @@ https://docs.mattermost.com/administration/migrating.html#migrating-from-slack
 
 
 <img src="https://user-images.githubusercontent.com/10592694/63678640-8b22b500-c82a-11e9-8f1e-73ee633dd33a.png" width="50%">
+
 Import finished
 
