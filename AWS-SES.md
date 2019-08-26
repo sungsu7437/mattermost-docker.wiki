@@ -22,7 +22,14 @@ If users don't set `Account Settings > Notifications > Email notifications` as `
 ![image](https://user-images.githubusercontent.com/10592694/63702187-6eee3a80-c861-11e9-8263-fbe61d2b95c5.png)
 
 ## 2. Configure SMTP settings
-### 2.1. 
-
+### 2.1. Click System Console menu
 <img src="https://user-images.githubusercontent.com/10592694/63702264-96dd9e00-c861-11e9-905b-4d306830c7b7.png" width="40%">
 
+### 2.2. Environment > Web Server. Set `Site URL` as your URL, `Listen Address` as `:80`
+![image](https://user-images.githubusercontent.com/10592694/63703076-33547000-c863-11e9-9f20-5614629edd98.png)
+
+
+### 2.3. SITE CONFIGURATION > Notifications
+
+
+![image](https://user-images.githubusercontent.com/10592694/63702638-461a7500-c862-11e9-8203-cb86bca651ef.png)
