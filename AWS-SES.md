@@ -1,6 +1,27 @@
 # Using Amazon SES SMTP Interface for Mattermost Emailing service
 https://forum.mattermost.org/t/disabling-user-email-notifications-by-default/3901
 
-If users don't set `Notifications > Email notifications` to `Never`, then email will sending events happen too much times.
+We want SMTP for just password reset system, but they combined email notifications and password reset for systems.
 
-So you just waste your money, don't use it or set user's config setting `Notifications > Email notifications` as `Never`.
+If users don't set `Account Settings > Notifications > Email notifications` as `Never`, then email will sending events happen too much times.
+
+**So it just wastes your money**, don't use this service or set all user's config setting `Account Settings > Notifications > Email notifications` as `Never`.
+
+<img src="https://user-images.githubusercontent.com/10592694/63701357-c55a7980-c85f-11e9-975d-24a8e5d8bb40.png" width="20%">
+<br>
+
+<img src="https://user-images.githubusercontent.com/10592694/63701294-a5c35100-c85f-11e9-9b42-c75fef52c449.png" width="50%">
+
+## 1. Create SMTP Credentials
+### 1.1. AWS SES Console > SMTP Settings > Create My SMTP Credentials
+![image](https://user-images.githubusercontent.com/10592694/63701845-baecaf80-c860-11e9-87a9-2cd465a09135.png)
+### 1.2. Create SMTP Credentials and download it.
+![image](https://user-images.githubusercontent.com/10592694/63701964-fb4c2d80-c860-11e9-8033-9c6c298ac021.png)
+
+### 1.3. Remember SMTP Username and SMTP Password
+![image](https://user-images.githubusercontent.com/10592694/63702187-6eee3a80-c861-11e9-8263-fbe61d2b95c5.png)
+
+## 2. Configure SMTP settings
+### 2.1. 
+
+![image](https://user-images.githubusercontent.com/10592694/63702264-96dd9e00-c861-11e9-905b-4d306830c7b7.png)
