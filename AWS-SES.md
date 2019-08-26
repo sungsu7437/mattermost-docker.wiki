@@ -47,3 +47,5 @@ If users don't set `Account Settings > Notifications > Email notifications` as `
 #### Set SMTP Server, SMTP Port, SMTP Server Username, SMTP Server Password values from AWS SES Service which you created.
 ![image](https://user-images.githubusercontent.com/10592694/63704320-c8586880-c865-11e9-9233-17e9197580c5.png)
 
+#### Select TLS as Connection Security and click `test connection` to check it works well.
+![image](https://user-images.githubusercontent.com/10592694/63704620-5fbdbb80-c866-11e9-9d2d-c8be9044e468.png)
