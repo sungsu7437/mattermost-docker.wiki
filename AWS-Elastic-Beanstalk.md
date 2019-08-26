@@ -1,4 +1,4 @@
-#  AWS Elasticbeanstalk service for mattermost.
+#  AWS Elasticbeanstalk service for mattermost
 
 ## 1. Configuring Dockerrun.aws.json
 ### 1.1. Setting `environment` values of Dockerrun.aws.json
