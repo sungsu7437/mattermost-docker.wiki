@@ -27,3 +27,5 @@ https://docs.aws.amazon.com/ko_kr/AmazonRDS/latest/UserGuide/USER_CreatePostgreS
 ![image](https://user-images.githubusercontent.com/10592694/63664086-16d31c00-c800-11e9-839c-41ffc22d83de.png)
 
 <img src="https://user-images.githubusercontent.com/10592694/63665539-b2678b00-c806-11e9-834a-74fafa572d71.png" width="70%">
+
+Remember `Master password` and `Endpoint` values for input environments
