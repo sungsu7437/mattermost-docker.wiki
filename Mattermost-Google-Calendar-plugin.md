@@ -83,3 +83,14 @@ function postMmost(msgBody){
 
 #### Check your schedule channel
 <img src="https://user-images.githubusercontent.com/10592694/63769409-b500d800-c90d-11e9-9593-55cf99ab3fcf.png" width="50%">
+
+## 3. Setting trigger
+### 3.1. Edit > Current project's triggers
+![image](https://user-images.githubusercontent.com/10592694/63769565-17f26f00-c90e-11e9-9973-f2053be72b38.png)
+
+### 3.2. Click `Add Trigger` button
+![image](https://user-images.githubusercontent.com/10592694/63769812-b54da300-c90e-11e9-8686-c3c5dd6c06d8.png)
+
+### 3.3. Select Time-driven for event source, Day timer for type of time based trigger, and 7am to 8am for time of day
+![image](https://user-images.githubusercontent.com/10592694/63769912-f04fd680-c90e-11e9-9423-ef20041d39a1.png)
+
