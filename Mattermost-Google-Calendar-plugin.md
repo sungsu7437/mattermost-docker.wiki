@@ -16,3 +16,7 @@ ref : https://grip.news/archives/1272
 
 Copy the URL
 ![image](https://user-images.githubusercontent.com/10592694/63749393-4f4d2580-c8e6-11e9-8307-5a9d8e92301c.png)
+
+## 2. Set GAS(Google Apps Script)
+### 2.1. Google Sheets > Tools > Script editor
+![image](https://user-images.githubusercontent.com/10592694/63749649-d8645c80-c8e6-11e9-9920-ba21e0602437.png)
