@@ -18,12 +18,19 @@ Remember the Webhook URL
 ![image](https://user-images.githubusercontent.com/10592694/63749393-4f4d2580-c8e6-11e9-8307-5a9d8e92301c.png)
 
 ## 2. Set GAS(Google Apps Script)
+### 2.1. Your Calendar > Settings and Sharing > Integrate calendar
+<img src="https://user-images.githubusercontent.com/10592694/63768938-774f7f80-c90c-11e9-8b1a-88f2767be8d4.png" width="50%">
+
+Copy the Calendar Id
+<img src="https://user-images.githubusercontent.com/10592694/63769087-dca37080-c90c-11e9-9416-e99398a146e0.png" width="50%">
+
+
 ### 2.1. Google Sheets > Tools > Script editor
 <img src="https://user-images.githubusercontent.com/10592694/63749649-d8645c80-c8e6-11e9-9920-ba21e0602437.png" width="50%">
 
 <img src="https://user-images.githubusercontent.com/10592694/63750265-1dd55980-c8e8-11e9-8ae0-23f080b594a0.png" width="50%">
 
-### 2.2. Type with following codes. Change `calendarId`, `webhookUrl` variables.
+### 2.2. Fill out with following codes. Change `calendarId`, `webhookUrl` variables as yours.
 
 ```
 var calendarId = "{your calendar id}";
@@ -69,3 +76,5 @@ function postMmost(msgBody){
 }
 
 ```
+
+### 2.3.
