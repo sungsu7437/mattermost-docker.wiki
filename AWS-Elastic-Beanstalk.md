@@ -101,3 +101,10 @@ eb create prod -i t2.small --elb-type network
 ![image](https://user-images.githubusercontent.com/10592694/63670478-c23b9b00-c817-11e9-8c71-93f64c0947fc.png)
 
 ![image](https://user-images.githubusercontent.com/10592694/63670568-0c248100-c818-11e9-8312-bdacb3064413.png)
+
+## 4. Update Dockerrun.aws.json 
+### 4.1. After you fix the Dockerrun.aws.json file, run following command to update your container
+```
+eb deploy
+```
+![image](https://user-images.githubusercontent.com/10592694/63742005-59fdbf80-c8d2-11e9-8083-ec61efecd17b.png)
