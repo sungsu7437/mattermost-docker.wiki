@@ -1,7 +1,17 @@
-https://grip.news/archives/1272
-
 # Setting Mattermost Google Calendar with webhook service
+ref : https://grip.news/archives/1272
 
+## 1. Creating Mattermost Webhook URL
+### 1.1. Select Integrations
 <img src="https://user-images.githubusercontent.com/10592694/63747570-6722aa80-c8e2-11e9-9fa4-a05378739be3.png" width="50%">
 
+### 1.2. Click Incoming Webhook 
+![image](https://user-images.githubusercontent.com/10592694/63747707-bd8fe900-c8e2-11e9-8f9f-9893c2039b3e.png)
 
+### 1.3. Click Add Incoming Webhook
+![image](https://user-images.githubusercontent.com/10592694/63748726-def1d480-c8e4-11e9-9af9-730bebbad9a6.png)
+
+### 1.4. Configure the Webhook, check `Lock to this channel` and click save button
+![image](https://user-images.githubusercontent.com/10592694/63749041-8a028e00-c8e5-11e9-84b4-0917c4a0c2c0.png)
+
+###
