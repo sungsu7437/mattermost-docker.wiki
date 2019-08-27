@@ -86,7 +86,7 @@ function postMmost(msgBody){
 
 ## 3. Setting trigger
 ### 3.1. Edit > Current project's triggers
-![image](https://user-images.githubusercontent.com/10592694/63769565-17f26f00-c90e-11e9-9973-f2053be72b38.png)
+![image](https://user-images.githubusercontent.com/10592694/63770323-e67aa300-c90f-11e9-95a5-de580c1a63f9.png)
 
 #### Click `Add Trigger` button
 ![image](https://user-images.githubusercontent.com/10592694/63769812-b54da300-c90e-11e9-8686-c3c5dd6c06d8.png)
