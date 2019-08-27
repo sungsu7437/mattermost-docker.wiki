@@ -1,5 +1,5 @@
 # Setting Mattermost Google Calendar with webhook service
-ref : https://grip.news/archives/1272
+REF : https://grip.news/archives/1272
 
 ## 1. Creating Mattermost Webhook URL
 ### 1.1. Select Integrations
