@@ -14,7 +14,7 @@ ref : https://grip.news/archives/1272
 ### 1.4. Configure the Webhook, check `Lock to this channel` and click save button
 ![image](https://user-images.githubusercontent.com/10592694/63749041-8a028e00-c8e5-11e9-84b4-0917c4a0c2c0.png)
 
-Copy the URL
+Remember the Webhook URL
 ![image](https://user-images.githubusercontent.com/10592694/63749393-4f4d2580-c8e6-11e9-8307-5a9d8e92301c.png)
 
 ## 2. Set GAS(Google Apps Script)
@@ -23,3 +23,48 @@ Copy the URL
 
 ### 2.2. 
 <img src="https://user-images.githubusercontent.com/10592694/63750265-1dd55980-c8e8-11e9-8ae0-23f080b594a0.png" width="50%">
+
+```
+var calendarId = "{your calendar id}";
+var webhookUrl = "{your webhook URL}";
+
+function myFunction() {
+  Logger.log("\n Event Notification Begin \n");
+  
+  listupTodayEvents(calendarId);
+  Logger.log("\n Finished! \n");
+}
+
+function listupTodayEvents(cal_id){
+  var currentDate = new Date(); 
+  var cal = CalendarApp.getCalendarById(cal_id); 
+  var events = cal.getEventsForDay(currentDate);
+
+  var msgBody = "";  
+  for(var i=0; i < events.length; i++){
+    msgBody += "##### "+ events[i].getTitle()+"\n";
+    msgBody += "- "+Utilities.formatDate(events[i].getStartTime(),"GMT+0900","MMMM dd, yyyy HH mm a")+" ~ "+Utilities.formatDate(events[i].getEndTime(),"GMT+0900","MMMM dd, yyyy HH mm a")+"\n";
+  }
+  postMmost(msgBody);
+  Logger.log(msgBody);
+}
+
+function postMmost(msgBody){
+
+  var payload = {
+    "text" : msgBody,
+    "icon_url" : "https://img.icons8.com/color/420/google-calendar.png",
+    "username" : "MTWORKS",
+  }
+
+  var options = {
+    "method" : "POST",
+    "contentType" : "application/json",
+    "payload" : JSON.stringify(payload)
+  }
+
+  var response = UrlFetchApp.fetch(webhookUrl, options);
+  var content = response.getContentText("UTF-8");
+}
+
+```
