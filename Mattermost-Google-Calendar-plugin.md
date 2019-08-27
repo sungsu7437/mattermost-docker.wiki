@@ -92,5 +92,4 @@ function postMmost(msgBody){
 ![image](https://user-images.githubusercontent.com/10592694/63769812-b54da300-c90e-11e9-8686-c3c5dd6c06d8.png)
 
 #### Select `Time-driven` for event source, `Day timer` for type of time based trigger, and `7am to 8am` for time of day
-![image](https://user-images.githubusercontent.com/10592694/63769912-f04fd680-c90e-11e9-9423-ef20041d39a1.png)
-
+<img src="https://user-images.githubusercontent.com/10592694/63769912-f04fd680-c90e-11e9-9423-ef20041d39a1.png" width="70%">
