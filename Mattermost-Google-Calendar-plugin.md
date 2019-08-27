@@ -14,4 +14,5 @@ ref : https://grip.news/archives/1272
 ### 1.4. Configure the Webhook, check `Lock to this channel` and click save button
 ![image](https://user-images.githubusercontent.com/10592694/63749041-8a028e00-c8e5-11e9-84b4-0917c4a0c2c0.png)
 
-###
+Copy the URL
+![image](https://user-images.githubusercontent.com/10592694/63749393-4f4d2580-c8e6-11e9-8307-5a9d8e92301c.png)
