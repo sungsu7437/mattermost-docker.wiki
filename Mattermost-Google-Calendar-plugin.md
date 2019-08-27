@@ -19,4 +19,7 @@ Copy the URL
 
 ## 2. Set GAS(Google Apps Script)
 ### 2.1. Google Sheets > Tools > Script editor
-![image](https://user-images.githubusercontent.com/10592694/63749649-d8645c80-c8e6-11e9-9920-ba21e0602437.png)
+<img src="https://user-images.githubusercontent.com/10592694/63749649-d8645c80-c8e6-11e9-9920-ba21e0602437.png" width="50%">
+
+### 2.2. 
+<img src="https://user-images.githubusercontent.com/10592694/63750265-1dd55980-c8e8-11e9-8ae0-23f080b594a0.png" width="50%">
