@@ -47,14 +47,19 @@ function listupTodayEvents(cal_id){
   var currentDate = new Date(); 
   var cal = CalendarApp.getCalendarById(cal_id); 
   var events = cal.getEventsForDay(currentDate);
-
   var msgBody = "";  
-  for(var i=0; i < events.length; i++){
-    msgBody += "##### "+ events[i].getTitle()+"\n";
-    msgBody += "- "+Utilities.formatDate(events[i].getStartTime(),"GMT+0900","MMMM dd, yyyy HH mm a")+" ~ "+Utilities.formatDate(events[i].getEndTime(),"GMT+0900","MMMM dd, yyyy HH mm a")+"\n";
+  
+  if(events.length == 0) {
+    msgBody += "There are no events today"+ "\n";
   }
-  postMmost(msgBody);
+  else {
+    for(var i=0; i < events.length; i++){
+      msgBody += "##### "+ events[i].getTitle()+"\n";
+      msgBody += "- "+Utilities.formatDate(events[i].getStartTime(),"GMT+0900","MMMM dd, yyyy HH mm a")+" ~ "+Utilities.formatDate(events[i].getEndTime(),"GMT+0900","MMMM dd, yyyy HH mm a")+"\n";
+    }
+  }
   Logger.log(msgBody);
+  postMmost(msgBody);
 }
 
 function postMmost(msgBody){
@@ -74,6 +79,7 @@ function postMmost(msgBody){
   var response = UrlFetchApp.fetch(webhookUrl, options);
   var content = response.getContentText("UTF-8");
 }
+
 
 ```
 
