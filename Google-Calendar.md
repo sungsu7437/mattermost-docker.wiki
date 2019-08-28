@@ -91,7 +91,7 @@ function postMmost(msgBody, calName){
 <img src="https://user-images.githubusercontent.com/10592694/63769409-b500d800-c90d-11e9-9593-55cf99ab3fcf.png" width="50%">
 
 #### If you want to change usernames and picture icons like this 
-![image](https://user-images.githubusercontent.com/10592694/63821157-e1a50600-c986-11e9-8ef9-bc2ad9a6080e.png)
+<img src="https://user-images.githubusercontent.com/10592694/63821157-e1a50600-c986-11e9-8ef9-bc2ad9a6080e.png" width="50%">
 
 #### System Console > Integrations > Integration Management
 #### Enable integrations to override usernames : `true` 
