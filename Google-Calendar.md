@@ -90,6 +90,14 @@ function postMmost(msgBody, calName){
 #### Check your schedule channel
 <img src="https://user-images.githubusercontent.com/10592694/63769409-b500d800-c90d-11e9-9593-55cf99ab3fcf.png" width="50%">
 
+#### If you want to change usernames and picture icons like this 
+![image](https://user-images.githubusercontent.com/10592694/63821157-e1a50600-c986-11e9-8ef9-bc2ad9a6080e.png)
+
+#### System Console > Integrations > Integration Management
+#### Enable integrations to override usernames : `true` 
+#### Enable integrations to override profile picture icons : `true`
+![image](https://user-images.githubusercontent.com/10592694/63821272-54ae7c80-c987-11e9-8ab2-b6f88ce9626e.png)
+
 ## 3. Setting trigger
 ### 3.1. Edit > Current project's triggers
 <img src="https://user-images.githubusercontent.com/10592694/63770323-e67aa300-c90f-11e9-95a5-de580c1a63f9.png" width="50%">
