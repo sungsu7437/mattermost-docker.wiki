@@ -47,6 +47,7 @@ function listupTodayEvents(cal_id){
   var currentDate = new Date(); 
   var cal = CalendarApp.getCalendarById(cal_id); 
   var events = cal.getEventsForDay(currentDate);
+  var calName = cal.getName();
   var msgBody = "";  
   
   if(events.length == 0) {
@@ -59,15 +60,15 @@ function listupTodayEvents(cal_id){
     }
   }
   Logger.log(msgBody);
-  postMmost(msgBody);
+  postMmost(msgBody, calName);
 }
 
-function postMmost(msgBody){
+function postMmost(msgBody, calName){
 
   var payload = {
     "text" : msgBody,
     "icon_url" : "https://img.icons8.com/color/420/google-calendar.png",
-    "username" : "MTWORKS",
+    "username" : calName,
   }
 
   var options = {
@@ -79,7 +80,6 @@ function postMmost(msgBody){
   var response = UrlFetchApp.fetch(webhookUrl, options);
   var content = response.getContentText("UTF-8");
 }
-
 
 ```
 
