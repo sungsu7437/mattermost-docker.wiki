@@ -82,12 +82,4 @@ function postMmost(output){
 <img src="https://user-images.githubusercontent.com/10592694/63769312-79660e00-c90d-11e9-9184-5fc5936e20f1.png" width="50%">
 
 #### Check your email channel
-<img src="https://user-images.githubusercontent.com/10592694/63769409-b500d800-c90d-11e9-9593-55cf99ab3fcf.png" width="50%">
-
-#### If you want to change usernames and picture icons like this 
-<img src="https://user-images.githubusercontent.com/10592694/63821157-e1a50600-c986-11e9-8ef9-bc2ad9a6080e.png" width="50%">
-
-#### System Console > Integrations > Integration Management
-#### Enable integrations to override usernames : `true` 
-#### Enable integrations to override profile picture icons : `true`
-![image](https://user-images.githubusercontent.com/10592694/63821272-54ae7c80-c987-11e9-8ab2-b6f88ce9626e.png)
+<img src="https://user-images.githubusercontent.com/10592694/63838021-863f3c00-c9b7-11e9-9463-264cfad157cf.png" width="50%">
