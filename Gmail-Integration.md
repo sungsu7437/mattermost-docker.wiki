@@ -108,6 +108,8 @@ function enrollEmail() {
   watchRes.labelFilterAction = "include";
   watchRes.topicName = "YOUR TOPIC NAME";
   
-  var response Gmail.Users.watch(watchRes, "YOUR EMAIL ACCOUNT");
+  var response = Gmail.Users.watch(watchRes, "YOUR EMAIL ACCOUNT");
+  
+  Logger.log(response)
 }
 ```
