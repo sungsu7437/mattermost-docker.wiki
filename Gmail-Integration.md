@@ -23,6 +23,21 @@ Remember the Webhook URL
 
 <img src="https://user-images.githubusercontent.com/10592694/63750265-1dd55980-c8e8-11e9-8ae0-23f080b594a0.png" width="50%">
 
+### 2.2. Connect your GCP project with your GAS
+#### Resources > Cloud Platform Project
+![image](https://user-images.githubusercontent.com/10592694/63928349-5dd44200-ca8a-11e9-85f9-9ec5f5ac5281.png)
+
+#### Type your GCP project number and click `Set Project` button
+![image](https://user-images.githubusercontent.com/10592694/63928725-071b3800-ca8b-11e9-8c09-5fced53842b5.png)
+
+![image](https://user-images.githubusercontent.com/10592694/63928915-709b4680-ca8b-11e9-87de-777fde78f258.png)
+
+#### Click Confirm
+![image](https://user-images.githubusercontent.com/10592694/63928982-96c0e680-ca8b-11e9-8615-d977a565ba48.png)
+
+#### Connecting finished
+![image](https://user-images.githubusercontent.com/10592694/63929047-b5bf7880-ca8b-11e9-9366-a1f1e69124f1.png)
+
 ### 2.2. Resources > Advanced Google Services
 <img src="https://user-images.githubusercontent.com/10592694/63912419-d4137d00-ca67-11e9-8176-4a97b9549366.png" width="50%">
 
@@ -114,6 +129,68 @@ function enrollEmail() {
 }
 ```
 
+```
+var webhookUrl = "http://prod.vixhcpnpqh.us-west-2.elasticbeanstalk.com/hooks/hcjtr1k5x7bzmfixu755wxpfmo";
+
+function doPost(e) {
+  Logger.log("\n Gmail Notification Begin \n");
+  sendEmail();
+  Logger.log("\n Finished! \n");
+  return 200;
+}
+
+function enrollEmail() {
+  var watchRes = Gmail.newWatchRequest();
+  watchRes.labelIds = ["INBOX"];
+  watchRes.labelFilterAction = "include";
+  watchRes.topicName = "projects/main-beanbag-170603/topics/gmailTrigger";
+  
+  var response =  Gmail.Users.watch(watchRes, "sungsu7437@gmail.com");
+  
+  Logger.log(response)
+}
+
+function sendEmail() {
+  var messages = [];
+  var threads = GmailApp.getInboxThreads(0, 1);
+  
+  messages = messages.concat(threads[0].getMessages())
+  
+  for (var i = 0; i < messages.length; i++) {
+    var message = messages[i];
+    Logger.log(message);
+
+    var output = '*New Email*';
+    output += '\n*from:* ' + message.getFrom();
+    output += '\n*to:* ' + message.getTo();
+    output += '\n*cc:* ' + message.getCc();
+    output += '\n*date:* ' + message.getDate();
+    output += '\n*subject:* ' + message.getSubject();
+    output += '\n*body:* ' + message.getPlainBody();
+    Logger.log(output);
+    postMmost(output)
+  }
+}
+
+function postMmost(msgBody){
+
+  var payload = {
+    "text" : msgBody,
+    "icon_url" : "https://img.icons8.com/color/420/google-calendar.png",
+    "username" : "gmail",
+  }
+
+  var options = {
+    "method" : "POST",
+    "contentType" : "application/json",
+    "payload" : JSON.stringify(payload)
+  }
+
+  var response = UrlFetchApp.fetch(webhookUrl, options);
+  var content = response.getContentText("UTF-8");
+}
+
+```
 #### Select enrollEmail function and click run button.
 ![image](https://user-images.githubusercontent.com/10592694/63923190-0ed5df00-ca81-11e9-95e3-02ee08147843.png)
 
