@@ -93,3 +93,21 @@ Remember the Webhook URL
 
 #### Check your email channel
 <img src="https://user-images.githubusercontent.com/10592694/63838021-863f3c00-c9b7-11e9-9463-264cfad157cf.png" width="50%">
+
+```
+function doPost(e) {
+  var message = JSON.parse(e.postData.getDataAsString()).message;
+  var data = Utilities.newBlob(Utilities.base64Decode(message.data)).getDataAsString();
+  Logger.log(data)
+  return 200;
+}
+
+function enrollEmail() {
+  var watchRes = Gmail.newWatchRequest();
+  watchRes.labelIds = ["INBOX"];
+  watchRes.labelFilterAction = "include";
+  watchRes.topicName = "YOUR TOPIC NAME";
+  
+  var response Gmail.Users.watch(watchRes, "YOUR EMAIL ACCOUNT");
+}
+```
