@@ -113,3 +113,13 @@ function enrollEmail() {
   Logger.log(response)
 }
 ```
+
+#### Select enrollEmail function and click run button.
+![image](https://user-images.githubusercontent.com/10592694/63923190-0ed5df00-ca81-11e9-95e3-02ee08147843.png)
+
+#### Click review permissions button
+![image](https://user-images.githubusercontent.com/10592694/63923023-c28a9f00-ca80-11e9-9ef8-02c379c9388c.png)
+
+#### Click allow button
+![image](https://user-images.githubusercontent.com/10592694/63923152-fe256900-ca80-11e9-948c-9945956cc491.png)
+
