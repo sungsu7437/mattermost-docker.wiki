@@ -1,4 +1,5 @@
 # Integrating Mattermost Gmail with GAS(Google Apps Script) and webhook service
+REF: https://www.youtube.com/watch?v=wjHp9_NAEJo
 
 ## 1. Creating Mattermost Webhook URL
 ### 1.1. Select Integrations
@@ -17,64 +18,73 @@ Remember the Webhook URL
 ![image](https://user-images.githubusercontent.com/10592694/63749393-4f4d2580-c8e6-11e9-8307-5a9d8e92301c.png)
 
 ## 2. Set GAS(Google Apps Script)
-### 2.1. Google Sheets > Tools > Script editor
-<img src="https://user-images.githubusercontent.com/10592694/63749649-d8645c80-c8e6-11e9-9920-ba21e0602437.png" width="50%">
+### 2.1. Google Drive > New > More > Google Apps Script
+<img src="https://user-images.githubusercontent.com/10592694/63912040-72531300-ca67-11e9-90a7-f3197f55a5b4.png" width="50%">
 
 <img src="https://user-images.githubusercontent.com/10592694/63750265-1dd55980-c8e8-11e9-8ae0-23f080b594a0.png" width="50%">
 
-### 2.2. Fill out with following codes. Change `webhookUrl` variable as yours.
+### 2.2. Resources > Advanced Google Services
+<img src="https://user-images.githubusercontent.com/10592694/63912419-d4137d00-ca67-11e9-8176-4a97b9549366.png" width="50%">
 
-```
-var webhookUrl = "{your webhook URL}";
+### 2.3. Check to enable Gmail API
+<img src="https://user-images.githubusercontent.com/10592694/63912724-d6c2a200-ca68-11e9-9f0a-c74ea5658dc8.png" width="50%">
 
-function sendEmailToMmost() {
-  Logger.log("\n Gmail Notification Begin \n");
-  
-  sendEmail();
-  
-  Logger.log("\n Finished! \n");
-}
 
-function sendEmail() {
-  var messages = [];
-  var threads = GmailApp.getInboxThreads(0, 1);
-  
-  messages = messages.concat(threads[0].getMessages())
-  
-  for (var i = 0; i < messages.length; i++) {
-    var message = messages[i];
-    Logger.log(message);
+### 2.4. https://console.cloud.google.com/apis/library 
+![image](https://user-images.githubusercontent.com/10592694/63912770-f8238e00-ca68-11e9-9f3a-60416e8c92db.png)
 
-    var output = '*New Email*';
-    output += '\n*from:* ' + message.getFrom();
-    output += '\n*to:* ' + message.getTo();
-    output += '\n*cc:* ' + message.getCc();
-    output += '\n*date:* ' + message.getDate();
-    output += '\n*subject:* ' + message.getSubject();
-    output += '\n*body:* ' + message.getPlainBody();
-    Logger.log(output);
-    postMmost(output)
-  }
-}
+#### Search Gmail API
+![image](https://user-images.githubusercontent.com/10592694/63912792-02458c80-ca69-11e9-8c01-6f61eecd3edc.png)
 
-function postMmost(output){
+#### Enable Gmail API
+![image](https://user-images.githubusercontent.com/10592694/63912811-0d98b800-ca69-11e9-9de3-fe483c176d84.png)
 
-  var payload = {
-    'text': output,
-    "icon_url" : "https://img.icons8.com/color/420/gmail.png",
-    'username': 'gmail-bot',
-  };
-  var options = {
-    "method" : "POST",
-    "contentType" : "application/json",
-    "payload" : JSON.stringify(payload)
-  }
+### 2.6. Publish > Deploy as Web App
+![image](https://user-images.githubusercontent.com/10592694/63914194-62d6c880-ca6d-11e9-8c2c-d094f366fa46.png)
 
-  var response = UrlFetchApp.fetch(webhookUrl, options);
-  var content = response.getContentText("UTF-8");
-}
+#### Project version: `1`, Execute the app as: `Me`, Who has access to the app: `Anyone, even anonymous` and click Deploy
+![image](https://user-images.githubusercontent.com/10592694/63914246-8dc11c80-ca6d-11e9-9c20-2298f9c101e1.png)
+#### Remember your web app URL
+![image](https://user-images.githubusercontent.com/10592694/63914366-f14b4a00-ca6d-11e9-9741-c9a8b4d620cf.png)
 
-```
+### 2.7. Publish > Register in Chrome Web Store
+![image](https://user-images.githubusercontent.com/10592694/63917169-ffe92f80-ca74-11e9-91d1-acdc11974965.png)
+#### Click Register Web App
+![image](https://user-images.githubusercontent.com/10592694/63917624-fdd3a080-ca75-11e9-9f40-8003c112aea1.png)
+
+### 2.8. Verify your Web App domain
+#### Google Cloud > APIs & Services > Domain verification
+![image](https://user-images.githubusercontent.com/10592694/63918585-e8f80c80-ca77-11e9-8ed1-cb49992f4606.png)
+
+#### Type your Web App domain (erase /exec) and click add domain button
+![image](https://user-images.githubusercontent.com/10592694/63918671-1644ba80-ca78-11e9-98ae-01a5e9ed24af.png)
+
+![image](https://user-images.githubusercontent.com/10592694/63918743-3f654b00-ca78-11e9-8518-d3468638d913.png)
+
+
+## 3. Setting Cloud Pub/Sub (https://cloud.google.com/pubsub/)
+### 3.1. Creating Cloud Pub/Sub
+#### Click Create Topic
+![image](https://user-images.githubusercontent.com/10592694/63916042-85b7ab80-ca72-11e9-896f-72c9246a0393.png)
+#### Topic Name : `gmailTrigger`
+![image](https://user-images.githubusercontent.com/10592694/63916305-20b08580-ca73-11e9-876f-37e8ef25a0e8.png)
+
+### 3.2. Setting Publisher
+#### Select your topic and click View permissions
+![image](https://user-images.githubusercontent.com/10592694/63916511-8a309400-ca73-11e9-8c28-4a4eeaf44232.png)
+#### Click Add member button
+![image](https://user-images.githubusercontent.com/10592694/63916760-07f49f80-ca74-11e9-93a3-90395b2451aa.png)
+#### Name: `gmail-api-push@system.gserviceaccount.com`, Role: `Pub/Sub Publisher`
+![image](https://user-images.githubusercontent.com/10592694/63916828-2c507c00-ca74-11e9-933e-d389541c0b57.png)
+
+![image](https://user-images.githubusercontent.com/10592694/63916930-628dfb80-ca74-11e9-930a-962096f032d9.png)
+
+### 3.3. Setting Sub Subscription
+#### Select your topic > Create subscription 
+![image](https://user-images.githubusercontent.com/10592694/63918894-9834e380-ca78-11e9-8a91-5164045cbaec.png)
+
+#### Subscription name: `appsScriptSub`, Delivery type: `Push`, Endpoint URL: `Your Web App URL` (include /exec), Subscription expiration: `Never expire` and click Create button
+![image](https://user-images.githubusercontent.com/10592694/63922093-fa90e280-ca7e-11e9-9dd2-7ded3bd25213.png)
 
 
 ### 2.4. Test the function
