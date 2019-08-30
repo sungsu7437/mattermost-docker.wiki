@@ -200,3 +200,5 @@ function postMmost(msgBody){
 #### Click allow button
 ![image](https://user-images.githubusercontent.com/10592694/63923152-fe256900-ca80-11e9-948c-9945956cc491.png)
 
+
+watch로 return되는 historyId를 startId로 기록해서 나중에 사용해야한다.
