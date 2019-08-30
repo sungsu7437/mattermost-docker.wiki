@@ -12,4 +12,4 @@ https://docs.mattermost.com/deployment/scaling.html
 5. Setting email service with [AWS SES](https://github.com/sungsu7437/mattermost-docker/wiki/AWS-SES)
 6. Integrating [Google Calendar](https://github.com/sungsu7437/mattermost-docker/wiki/Mattermost-Google-Calendar) with webhook, gas(Google Application Script) 
 
-![image](https://user-images.githubusercontent.com/10592694/63941570-dfd26400-caa6-11e9-992d-2af1a03134b7.png)
+![image](https://user-images.githubusercontent.com/10592694/63987112-d7fbd980-cb11-11e9-9cfb-31b72430b9fb.png)
