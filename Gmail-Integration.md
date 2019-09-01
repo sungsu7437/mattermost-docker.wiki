@@ -215,5 +215,8 @@ function postMmost(msgBody){
 #### Click allow button
 ![image](https://user-images.githubusercontent.com/10592694/63923152-fe256900-ca80-11e9-948c-9945956cc491.png)
 
+1. Webhook URL 생성
+2. Google cloud Pub/Sub 생성 (Google Apps Script와 연결된)
+3. GAS 에서 setHistoryId를 1일마다 갱신하는 트리거를 추가 (Google sheets에 저장됨)
 
 watch로 return되는 historyId를 startId로 기록해서 나중에 사용해야한다.
