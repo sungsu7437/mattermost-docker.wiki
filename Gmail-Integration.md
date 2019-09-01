@@ -110,44 +110,60 @@ Remember the Webhook URL
 <img src="https://user-images.githubusercontent.com/10592694/63838021-863f3c00-c9b7-11e9-9463-264cfad157cf.png" width="50%">
 
 ```
+var webhookUrl = "YOUR WEBHOOK URL";
+var spreadsheetId = "YOUR SPREADSHEET ID";
+var topicName = "YOUR TOPIC NAME";
+var gmailId = "YOUR GMAIL ID";
+
 function doPost(e) {
   var message = JSON.parse(e.postData.getDataAsString()).message;
-  var data = Utilities.newBlob(Utilities.base64Decode(message.data)).getDataAsString();
-  Logger.log(data)
+  var historyId = getHistoryId();
+  
+  checkHistory(gmailId, historyId)
   return 200;
+}
+
+function getHistoryId() {
+  var ss = SpreadsheetApp.openById(spreadsheetId)
+  var sheet = ss.getSheets()[0];
+  var values = sheet.getSheetValues(1, 1, 1, 1);
+  var historyId = values[0][0]
+
+  return historyId
+}
+
+function setHistoryId() {
+  var historyId = enrollEmail();
+  var ss = SpreadsheetApp.openById(spreadsheetId)
+  var sheet = ss.getSheets()[0].clear();
+  
+  ss.appendRow([historyId]);
 }
 
 function enrollEmail() {
   var watchRes = Gmail.newWatchRequest();
   watchRes.labelIds = ["INBOX"];
   watchRes.labelFilterAction = "include";
-  watchRes.topicName = "YOUR TOPIC NAME";
+  watchRes.topicName = topicName;
   
-  var response = Gmail.Users.watch(watchRes, "YOUR EMAIL ACCOUNT");
-  
+  var response =  Gmail.Users.watch(watchRes, gmailId);
   Logger.log(response)
-}
-```
-
-```
-var webhookUrl = "http://prod.vixhcpnpqh.us-west-2.elasticbeanstalk.com/hooks/hcjtr1k5x7bzmfixu755wxpfmo";
-
-function doPost(e) {
-  Logger.log("\n Gmail Notification Begin \n");
-  sendEmail();
-  Logger.log("\n Finished! \n");
-  return 200;
+  
+  return response.historyId
 }
 
-function enrollEmail() {
-  var watchRes = Gmail.newWatchRequest();
-  watchRes.labelIds = ["INBOX"];
-  watchRes.labelFilterAction = "include";
-  watchRes.topicName = "projects/main-beanbag-170603/topics/gmailTrigger";
-  
-  var response =  Gmail.Users.watch(watchRes, "sungsu7437@gmail.com");
-  
+function stopEmail() {
+  var response =  Gmail.Users.stop(gmailId)
   Logger.log(response)
+}
+
+function checkHistory(userId, historyId) {
+  var history = Gmail.Users.History.list('me', {startHistoryId:historyId}).history;
+  if (history && history.length > 0) {
+    if (history[history.length-1].messagesAdded) {
+      sendEmail();
+    };
+  }
 }
 
 function sendEmail() {
@@ -173,10 +189,9 @@ function sendEmail() {
 }
 
 function postMmost(msgBody){
-
   var payload = {
     "text" : msgBody,
-    "icon_url" : "https://img.icons8.com/color/420/google-calendar.png",
+    "icon_url" : "https://www.gstatic.com/images/icons/material/product/1x/gmail_64dp.png",
     "username" : "gmail",
   }
 
