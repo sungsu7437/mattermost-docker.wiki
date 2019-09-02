@@ -19,16 +19,17 @@ Remember the Webhook URL
 
 ## 2. Set GAS(Google Apps Script) and Google Sheets
 ### 2.1. Google Drive > New > Google Sheets
-![image](https://user-images.githubusercontent.com/10592694/64089989-ce79a800-cd83-11e9-8e45-2c45fd1ca65b.png)
+<img src="https://user-images.githubusercontent.com/10592694/64089989-ce79a800-cd83-11e9-8e45-2c45fd1ca65b.png" width="50%">
 
 #### Naming it as `Gmail HistoryID` and copy sheets id from URL
 ![image](https://user-images.githubusercontent.com/10592694/64090334-9bd0af00-cd85-11e9-972a-45f83fee348e.png)
 
-### 2.1. Google Drive > New > More > Google Apps Script
-<img src="https://user-images.githubusercontent.com/10592694/63912040-72531300-ca67-11e9-90a7-f3197f55a5b4.png" width="50%">
-
+### 2.2. Google Sheets > Tools > Script editor
+<img src="https://user-images.githubusercontent.com/10592694/63749649-d8645c80-c8e6-11e9-9920-ba21e0602437.png" width="50%">
 
 <img src="https://user-images.githubusercontent.com/10592694/63750265-1dd55980-c8e8-11e9-8ae0-23f080b594a0.png" width="50%">
+
+
 
 ### 2.2. Connect your GCP project with your GAS, Google Sheets
 #### Resources > Cloud Platform Project
