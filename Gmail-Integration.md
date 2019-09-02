@@ -216,7 +216,8 @@ function postMmost(msgBody){
 ![image](https://user-images.githubusercontent.com/10592694/63923152-fe256900-ca80-11e9-948c-9945956cc491.png)
 
 1. Webhook URL 생성
-2. Google cloud Pub/Sub 생성 (Google Apps Script와 연결된)
-3. GAS 에서 setHistoryId를 1일마다 갱신하는 트리거를 추가 (Google sheets에 저장됨)
-
-watch로 return되는 historyId를 startId로 기록해서 나중에 사용해야한다.
+2. Google cloud Pub/Sub 생성 (Google Apps Script와 연결)
+3. GAS 에 코드 복사
+4. setHistoryId function을 실행하여 subscribe를 수행 및 return 되는 historyId를 google sheet에 저장
+5. GAS 에서 setHistoryId를 1일마다 갱신하는 트리거를 추가 (Google sheets에 저장됨)
+6. Gmail API를 통해 트리거가 될때마다 Google sheets에 저장된 historyId를 활용하여 이메일 기록들을 불러오며 마지막 history가 messagesAdded 이면 신규 메일이 도착했다는 의미, 메일함을 읽어와서 webhook로 전달
