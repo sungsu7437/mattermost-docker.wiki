@@ -14,3 +14,7 @@ https://docs.mattermost.com/deployment/scaling.html
 7. Integrating [Gmail](https://github.com/sungsu7437/mattermost-docker/wiki/Gmail-Integration) with cloud pub/sub, GAS, webhook
 
 ![image](https://user-images.githubusercontent.com/10592694/63987112-d7fbd980-cb11-11e9-9cfb-31b72430b9fb.png)
+
+8. SSL with cloudflare
+
+![image](https://user-images.githubusercontent.com/10592694/64362250-26950080-d049-11e9-827c-1ada4dcbffff.png)
