@@ -181,13 +181,23 @@ function postMmost(msgBody){
 <img src="https://user-images.githubusercontent.com/10592694/63916930-628dfb80-ca74-11e9-930a-962096f032d9.png" width="50%">
 
 
-### 3.3. Setting Sub Subscription
+### 3.3. Setting Subscription
 #### Select your topic > Create subscription 
 ![image](https://user-images.githubusercontent.com/10592694/63918894-9834e380-ca78-11e9-8a91-5164045cbaec.png)
 
 #### Subscription name: `appsScriptSub`, Delivery type: `Push`, Endpoint URL: `Your Web App URL` (or Web Store Domain)(include /exec), Subscription expiration: `Never expire` and click Create button
 ![image](https://user-images.githubusercontent.com/10592694/63922093-fa90e280-ca7e-11e9-9dd2-7ded3bd25213.png)
 
+### 3.4 Copy your topic name and change the topic name value
+![image](https://user-images.githubusercontent.com/10592694/64417590-5b9a6500-d0d4-11e9-8891-1ca5fdbd74d7.png)
+
+### 3.5 Run enrollMail function to set a push notification watch on the given user mailbox.
+
+![image](https://user-images.githubusercontent.com/10592694/64417838-cb105480-d0d4-11e9-856c-47602593c3e8.png)
+
+#### If want to stop its notification, run stopMail function
+
+ 
 
 ### 2.4. Test the function
 #### Select your function and click run button.
