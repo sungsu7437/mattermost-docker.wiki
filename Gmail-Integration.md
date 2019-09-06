@@ -70,6 +70,10 @@ Remember the Webhook URL
 #### Click Register Web App
 ![image](https://user-images.githubusercontent.com/10592694/63917624-fdd3a080-ca75-11e9-9f40-8003c112aea1.png)
 
+#### If the Chrome Web Store domain and the Web app domain are different
+#### Use Chrome Web Store domain
+![image](https://user-images.githubusercontent.com/10592694/64416493-386eb600-d0d2-11e9-8077-e005ec4cf156.png)
+
 ### 2.8. Verify your Web App domain
 #### Google Cloud > APIs & Services > Domain verification
 ![image](https://user-images.githubusercontent.com/10592694/63918585-e8f80c80-ca77-11e9-8ed1-cb49992f4606.png)
