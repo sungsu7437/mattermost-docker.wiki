@@ -17,15 +17,10 @@ REF: https://www.youtube.com/watch?v=wjHp9_NAEJo
 Remember the Webhook URL
 ![image](https://user-images.githubusercontent.com/10592694/63749393-4f4d2580-c8e6-11e9-8307-5a9d8e92301c.png)
 
-## 2. Set GAS(Google Apps Script) and Google Sheets
-### 2.1. Google Drive > New > Google Sheets
-<img src="https://user-images.githubusercontent.com/10592694/64089989-ce79a800-cd83-11e9-8e45-2c45fd1ca65b.png" width="50%">
+## 2. Set GAS(Google Apps Script)
+### 2.1. https://script.google.com/home/start Click New script button.
 
-#### Naming it as `Gmail HistoryID` and copy sheets id from URL
-![image](https://user-images.githubusercontent.com/10592694/64090334-9bd0af00-cd85-11e9-972a-45f83fee348e.png)
-
-### 2.2. Google Sheets > Tools > Script editor
-<img src="https://user-images.githubusercontent.com/10592694/63749649-d8645c80-c8e6-11e9-9920-ba21e0602437.png" width="50%">
+<img src="https://user-images.githubusercontent.com/10592694/64415412-2e4bb800-d0d0-11e9-9e55-6990b4953dbe.png" width="50%">
 
 <img src="https://user-images.githubusercontent.com/10592694/63750265-1dd55980-c8e8-11e9-8ae0-23f080b594a0.png" width="50%">
 
