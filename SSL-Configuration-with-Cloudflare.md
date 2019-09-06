@@ -8,6 +8,8 @@ https://www.freenom.com
 
 ### Search free domain and Get it
 
+##### tk region is blocked on cloudflare. use another region 
+
 <img src="https://user-images.githubusercontent.com/10592694/64421954-d156fe80-d0dd-11e9-86c8-c624001565f2.png" width="70%">
 
 <img src="https://user-images.githubusercontent.com/10592694/64422064-19762100-d0de-11e9-9f4c-96d0cfbb36d5.png" width="70%">
