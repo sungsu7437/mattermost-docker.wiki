@@ -78,7 +78,7 @@ Remember the Webhook URL
 #### Google Cloud > APIs & Services > Domain verification
 ![image](https://user-images.githubusercontent.com/10592694/63918585-e8f80c80-ca77-11e9-8ed1-cb49992f4606.png)
 
-#### Type your Web App domain (erase /exec) and click add domain button
+#### Type your Web App domain (or Web Store Domain) (erase /exec) and click add domain button
 ![image](https://user-images.githubusercontent.com/10592694/63918671-1644ba80-ca78-11e9-98ae-01a5e9ed24af.png)
 
 ![image](https://user-images.githubusercontent.com/10592694/63918743-3f654b00-ca78-11e9-8518-d3468638d913.png)
@@ -95,11 +95,13 @@ Remember the Webhook URL
 #### Select your topic and click View permissions
 ![image](https://user-images.githubusercontent.com/10592694/63916511-8a309400-ca73-11e9-8c28-4a4eeaf44232.png)
 #### Click Add member button
-![image](https://user-images.githubusercontent.com/10592694/63916760-07f49f80-ca74-11e9-93a3-90395b2451aa.png)
+<img src="https://user-images.githubusercontent.com/10592694/63916760-07f49f80-ca74-11e9-93a3-90395b2451aa.png" width="50%">
+
 #### Name: `gmail-api-push@system.gserviceaccount.com`, Role: `Pub/Sub Publisher`
 ![image](https://user-images.githubusercontent.com/10592694/63916828-2c507c00-ca74-11e9-933e-d389541c0b57.png)
 
-![image](https://user-images.githubusercontent.com/10592694/63916930-628dfb80-ca74-11e9-930a-962096f032d9.png)
+<img src="https://user-images.githubusercontent.com/10592694/63916930-628dfb80-ca74-11e9-930a-962096f032d9.png" width="50%">
+
 
 ### 3.3. Setting Sub Subscription
 #### Select your topic > Create subscription 
