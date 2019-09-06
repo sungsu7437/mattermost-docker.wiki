@@ -57,6 +57,84 @@ Remember the Webhook URL
 #### Enable Gmail API
 ![image](https://user-images.githubusercontent.com/10592694/63912811-0d98b800-ca69-11e9-9de3-fe483c176d84.png)
 
+### 2.5. Copy and paste following code
+
+```
+var webhookUrl = "YOUR WEBHOOKURL";
+var topicName = "YOUR TOPIC NAME";
+var gmailId = "YOUR GMAIL ID";
+
+function doPost(e) {
+  checkInbox()
+  return 200;
+}
+
+function enrollEmail() {
+  var watchRes = Gmail.newWatchRequest();
+  watchRes.labelIds = ["INBOX"];
+  watchRes.labelFilterAction = "include";
+  watchRes.topicName = topicName;
+  
+  Logger.log(watchRes.topicName)
+  
+  var response =  Gmail.Users.watch(watchRes, gmailId);
+  Logger.log(response)
+  
+  return response.historyId
+}
+
+function stopEmail() {
+  var response =  Gmail.Users.stop(gmailId)
+  Logger.log(response)
+}
+
+
+function checkInbox() {
+  var threads = GmailApp.getInboxThreads(0, 10);
+  
+  for (var i = 0; i < threads.length; i++) {
+    if(!threads[i].isUnread())
+      continue;
+    
+    var messages = [];
+    messages = messages.concat(threads[i].getMessages())
+    
+    for (var j = 0; j < messages.length; j++) {
+      var message = messages[j];
+      var output = '*New Email*';
+      
+      output += '\n*from:* ' + message.getFrom();
+      output += '\n*to:* ' + message.getTo();
+      output += '\n*cc:* ' + message.getCc();
+      output += '\n*date:* ' + message.getDate();
+      output += '\n*subject:* ' + message.getSubject();
+      output += '\n*body:* ' + message.getPlainBody();
+      Logger.log(output);
+      postMmost(output)
+    }
+    
+    threads[i].markRead();
+  }
+}
+
+function postMmost(msgBody){
+  var payload = {
+    "text" : msgBody,
+    "icon_url" : "https://www.gstatic.com/images/icons/material/product/1x/gmail_64dp.png",
+    "username" : "gmail",
+  }
+
+  var options = {
+    "method" : "POST",
+    "contentType" : "application/json",
+    "payload" : JSON.stringify(payload)
+  }
+
+  var response = UrlFetchApp.fetch(webhookUrl, options);
+  var content = response.getContentText("UTF-8");
+}
+```
+
 ### 2.6. Publish > Deploy as Web App
 ![image](https://user-images.githubusercontent.com/10592694/63914194-62d6c880-ca6d-11e9-8c2c-d094f366fa46.png)
 
