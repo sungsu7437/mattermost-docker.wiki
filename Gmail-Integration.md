@@ -191,130 +191,19 @@ function postMmost(msgBody){
 ### 3.4 Copy your topic name and change the topic name value
 ![image](https://user-images.githubusercontent.com/10592694/64417590-5b9a6500-d0d4-11e9-8891-1ca5fdbd74d7.png)
 
-### 3.5 Run enrollMail function to set a push notification watch on the given user mailbox.
+### 3.5 Run `enrollEmail` function to set a push notification watch on the given user mailbox.
 
 ![image](https://user-images.githubusercontent.com/10592694/64417838-cb105480-d0d4-11e9-856c-47602593c3e8.png)
 
-#### If want to stop its notification, run stopMail function
+#### If want to stop its notification, run `stopEmail` function
 
- 
+#### When checkInbox triggered it checks last 10 mails in `INBOX` and if the mail is `UNREAD` status, it sends mail to webhook and check the mail as `READ` 
 
-### 2.4. Test the function
-#### Select your function and click run button.
-<img src="https://user-images.githubusercontent.com/10592694/63769312-79660e00-c90d-11e9-9184-5fc5936e20f1.png" width="50%">
+![image](https://user-images.githubusercontent.com/10592694/64418024-2b06fb00-d0d5-11e9-96b8-62fc78f0f2e4.png)
 
-#### Check your email channel
-<img src="https://user-images.githubusercontent.com/10592694/63838021-863f3c00-c9b7-11e9-9463-264cfad157cf.png" width="50%">
+### 3.6 Create trigger to prevent expiration for watching
+![image](https://user-images.githubusercontent.com/10592694/64418676-6c4bda80-d0d6-11e9-9128-419a9cb55c76.png)
 
-```
-var webhookUrl = "YOUR WEBHOOK URL";
-var spreadsheetId = "YOUR SPREADSHEET ID";
-var topicName = "YOUR TOPIC NAME";
-var gmailId = "YOUR GMAIL ID";
+## 4. Check it works well
 
-function doPost(e) {
-  var message = JSON.parse(e.postData.getDataAsString()).message;
-  var historyId = getHistoryId();
-  
-  checkHistory(gmailId, historyId)
-  return 200;
-}
-
-function getHistoryId() {
-  var ss = SpreadsheetApp.openById(spreadsheetId)
-  var sheet = ss.getSheets()[0];
-  var values = sheet.getSheetValues(1, 1, 1, 1);
-  var historyId = values[0][0]
-
-  return historyId
-}
-
-function setHistoryId() {
-  var historyId = enrollEmail();
-  var ss = SpreadsheetApp.openById(spreadsheetId)
-  var sheet = ss.getSheets()[0].clear();
-  
-  ss.appendRow([historyId]);
-}
-
-function enrollEmail() {
-  var watchRes = Gmail.newWatchRequest();
-  watchRes.labelIds = ["INBOX"];
-  watchRes.labelFilterAction = "include";
-  watchRes.topicName = topicName;
-  
-  var response =  Gmail.Users.watch(watchRes, gmailId);
-  Logger.log(response)
-  
-  return response.historyId
-}
-
-function stopEmail() {
-  var response =  Gmail.Users.stop(gmailId)
-  Logger.log(response)
-}
-
-function checkHistory(userId, historyId) {
-  var history = Gmail.Users.History.list('me', {startHistoryId:historyId}).history;
-  if (history && history.length > 0) {
-    if (history[history.length-1].messagesAdded) {
-      sendEmail();
-    };
-  }
-}
-
-function sendEmail() {
-  var messages = [];
-  var threads = GmailApp.getInboxThreads(0, 1);
-  
-  messages = messages.concat(threads[0].getMessages())
-  
-  for (var i = 0; i < messages.length; i++) {
-    var message = messages[i];
-    Logger.log(message);
-
-    var output = '*New Email*';
-    output += '\n*from:* ' + message.getFrom();
-    output += '\n*to:* ' + message.getTo();
-    output += '\n*cc:* ' + message.getCc();
-    output += '\n*date:* ' + message.getDate();
-    output += '\n*subject:* ' + message.getSubject();
-    output += '\n*body:* ' + message.getPlainBody();
-    Logger.log(output);
-    postMmost(output)
-  }
-}
-
-function postMmost(msgBody){
-  var payload = {
-    "text" : msgBody,
-    "icon_url" : "https://www.gstatic.com/images/icons/material/product/1x/gmail_64dp.png",
-    "username" : "gmail",
-  }
-
-  var options = {
-    "method" : "POST",
-    "contentType" : "application/json",
-    "payload" : JSON.stringify(payload)
-  }
-
-  var response = UrlFetchApp.fetch(webhookUrl, options);
-  var content = response.getContentText("UTF-8");
-}
-
-```
-#### Select enrollEmail function and click run button.
-![image](https://user-images.githubusercontent.com/10592694/63923190-0ed5df00-ca81-11e9-95e3-02ee08147843.png)
-
-#### Click review permissions button
-![image](https://user-images.githubusercontent.com/10592694/63923023-c28a9f00-ca80-11e9-9ef8-02c379c9388c.png)
-
-#### Click allow button
-![image](https://user-images.githubusercontent.com/10592694/63923152-fe256900-ca80-11e9-948c-9945956cc491.png)
-
-1. Webhook URL 생성
-2. Google cloud Pub/Sub 생성 (Google Apps Script와 연결)
-3. GAS 에 코드 복사
-4. setHistoryId function을 실행하여 subscribe를 수행 및 return 되는 historyId를 google sheet에 저장
-5. GAS 에서 setHistoryId를 1일마다 갱신하는 트리거를 추가 (Google sheets에 저장됨)
-6. Gmail API를 통해 트리거가 될때마다 Google sheets에 저장된 historyId를 활용하여 이메일 기록들을 불러오며 마지막 history가 messagesAdded 이면 신규 메일이 도착했다는 의미, 메일함을 읽어와서 webhook로 전달
+![image](https://user-images.githubusercontent.com/10592694/64418850-b2a13980-d0d6-11e9-91cb-be7c6ee75a5e.png)
