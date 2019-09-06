@@ -107,7 +107,7 @@ Remember the Webhook URL
 #### Select your topic > Create subscription 
 ![image](https://user-images.githubusercontent.com/10592694/63918894-9834e380-ca78-11e9-8a91-5164045cbaec.png)
 
-#### Subscription name: `appsScriptSub`, Delivery type: `Push`, Endpoint URL: `Your Web App URL` (include /exec), Subscription expiration: `Never expire` and click Create button
+#### Subscription name: `appsScriptSub`, Delivery type: `Push`, Endpoint URL: `Your Web App URL` (or Web Store Domain)(include /exec), Subscription expiration: `Never expire` and click Create button
 ![image](https://user-images.githubusercontent.com/10592694/63922093-fa90e280-ca7e-11e9-9dd2-7ded3bd25213.png)
 
 
