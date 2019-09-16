@@ -17,5 +17,8 @@ https://docs.mattermost.com/deployment/scaling.html
 
 8. SSL with [Cloudflare](https://github.com/sungsu7437/mattermost-docker/wiki/SSL-Configuration-with-Cloudflare)
 
-
 ![image](https://user-images.githubusercontent.com/10592694/64362250-26950080-d049-11e9-827c-1ada4dcbffff.png)
+
+8. SSL with AWS Certificate Manager (Your Domain Needed)
+
+![image](https://user-images.githubusercontent.com/10592694/64954631-23a7d480-d8c1-11e9-83d8-ad83c8058ad7.png)
