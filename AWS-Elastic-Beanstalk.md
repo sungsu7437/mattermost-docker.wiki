@@ -68,6 +68,16 @@
     ]
 }
 ```
+* `DB_HOST` : AWS RDS postgreSQL DB Endpoint
+* `MM_USERNAME` : AWS RDS postgreSQL DB Username
+* `MM_PASSWORD` : AWS RDS postgreSQL DB Password
+
+* `MM_DRIVER_NAME` : amazons3
+* `MM_AMAZON_S3_BUCKET` : AWS S3 bucket name
+* `MM_AMAZON_S3_REGION` : AWS S3 bucket region
+
+* `MM_AMAZON_S3_ACCESS_KEY_ID` : AWS access key id
+* `MM_AMAZON_S3_SECRET_ACCESS_KEY` : AWS secret access key
 ### 1.2. Setting EC2 instance as `private`
 https://docs.aws.amazon.com/ko_kr/elasticbeanstalk/latest/dg/using-features.managing.vpc.html
 ```
@@ -83,17 +93,6 @@ option_settings:
       Subnets: subnet-026c6117b178a9c45,subnet-0839e902f656e8bd1
 
 ```
-* `DB_HOST` : AWS RDS postgreSQL DB Endpoint
-* `MM_USERNAME` : AWS RDS postgreSQL DB Username
-* `MM_PASSWORD` : AWS RDS postgreSQL DB Password
-
-* `MM_DRIVER_NAME` : amazons3
-* `MM_AMAZON_S3_BUCKET` : AWS S3 bucket name
-* `MM_AMAZON_S3_REGION` : AWS S3 bucket region
-
-* `MM_AMAZON_S3_ACCESS_KEY_ID` : AWS access key id
-* `MM_AMAZON_S3_SECRET_ACCESS_KEY` : AWS secret access key
-
 ## 2. Install
 ### 2.1. Needs EB Cli
 https://docs.aws.amazon.com/ko_kr/elasticbeanstalk/latest/dg/eb-cli3.html
