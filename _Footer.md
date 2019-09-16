@@ -1,0 +1,1 @@
+Todo - Add how to setting private subnets for ec2
