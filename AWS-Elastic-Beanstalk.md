@@ -68,7 +68,21 @@
     ]
 }
 ```
+### 1.2. Setting EC2 instance as `private`
+https://docs.aws.amazon.com/ko_kr/elasticbeanstalk/latest/dg/using-features.managing.vpc.html
+```
+mkdir .ebextensions
+vi .ebextensions/vpc.config
 
+option_settings:
+   aws:ec2:vpc:
+      VPCId: vpc-087a68c03b9c50c84
+      AssociatePublicIpAddress: 'false'
+      ELBScheme: public
+      ELBSubnets: subnet-0fe6b36bcb0ffc462,subnet-032fe3068297ac5b2
+      Subnets: subnet-026c6117b178a9c45,subnet-0839e902f656e8bd1
+
+```
 * `DB_HOST` : AWS RDS postgreSQL DB Endpoint
 * `MM_USERNAME` : AWS RDS postgreSQL DB Username
 * `MM_PASSWORD` : AWS RDS postgreSQL DB Password
