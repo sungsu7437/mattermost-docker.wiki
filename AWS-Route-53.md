@@ -57,4 +57,5 @@ from : https://docs.aws.amazon.com/ko_kr/acm/latest/userguide/gs-acm-validate-dn
 ### 4.3. Type url, select A - IPv4 address for type, click Yes for Alis, type your nlb name, and click `Create` button.
 ![image](https://user-images.githubusercontent.com/10592694/64957292-94ea8600-d8c7-11e9-846a-7f9a4b90ba68.png)
 
-### 4.4. Now url which you typed is connected with your nlb
+
+Now url which you typed is connected with your nlb
