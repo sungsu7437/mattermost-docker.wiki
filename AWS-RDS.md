@@ -42,7 +42,7 @@ sudo apt-get install postgresql-10
 
 ### 2.2. Dump Data
 ```
-pg_dump -h {DB_HOST} -U {DB_USERNAME} -W -F t db_name > /path/to/your/file/dump_name.tar
+pg_dump -h {DB_HOST} -U {DB_USERNAME} -W -F t {DB_NAME} > /path/to/your/file/dump_name.tar
 
 pg_dump -h mattermost.example.us-west-2.rds.amazonaws.com -U postgres -W -F t mattermost > dump_name.tar
 ```
@@ -51,6 +51,6 @@ pg_dump -h mattermost.example.us-west-2.rds.amazonaws.com -U postgres -W -F t ma
 ```
 pg_restore -h {DB_HOST} -d {DB_NAME} /path/to/your/file/dump_name.tar -W -c -U {DB_USER_NAME}
 
-pg_restore -h mattermost.example.us-west-2.rds.amazonaws.com -d {DB_NAME} dump_name.tar -W -c -U {DB_USER_NAME}
+pg_restore -h mattermost.example.us-west-2.rds.amazonaws.com -d mattermost dump_name.tar -W -c -U postgres
 
 ```
