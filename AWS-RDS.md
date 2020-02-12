@@ -29,3 +29,13 @@ https://docs.aws.amazon.com/ko_kr/AmazonRDS/latest/UserGuide/USER_CreatePostgreS
 <img src="https://user-images.githubusercontent.com/10592694/63668694-c5805800-c812-11e9-889b-a85b9de1121a.png" width="70%">
 
 Remember `Mater username`, `Master password` and `Endpoint` values for input environments
+
+## 2. PostgreSQL Migration
+
+### 2.1. Generate Ubuntu 16.04 AMI and run following commands to install PostgreSQL 10.6
+```
+wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
+sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ $(lsb_release -sc)-pgdg main" > /etc/apt/sources.list.d/PostgreSQL.list'
+sudo apt-get -y update
+sudo apt-get install postgresql-10
+```
