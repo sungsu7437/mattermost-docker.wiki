@@ -39,3 +39,11 @@ sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ $(lsb_release -sc
 sudo apt-get -y update
 sudo apt-get install postgresql-10
 ```
+
+### 2.2. 
+```
+pg_dump -h {DB_HOST} -U {DB_USERNAME} -W -F t db_name > /path/to/your/file/dump_name.tar
+
+pg_dump -h mattermost.example.us-west-2.rds.amazonaws.com
+ -U postgres -W -F t mattermost > dump_name.tar
+```
