@@ -1,6 +1,12 @@
 # Creating a DB Instance for Database Engine
 
 https://docs.aws.amazon.com/ko_kr/AmazonRDS/latest/UserGuide/USER_CreatePostgreSQLInstance.html
+## 0. Create Private Subnet Group
+### 0.1. Amazon RDB -> Subnet groups -> Create DB Subnet Group
+![image](https://user-images.githubusercontent.com/10592694/74400570-a37e9e80-4e61-11ea-8f74-b1ea060ef88d.png)
+
+### 0.2. Select VPC and choose private subnets
+![image](https://user-images.githubusercontent.com/10592694/74400726-33bce380-4e62-11ea-97a6-0c48997b7460.png)
 
 ## 1. Create a PostgreSQL DB instance
 ### 1.1. In RDS > Create database page, choose Standard Create and PostgreSQL (10.6-R1)
