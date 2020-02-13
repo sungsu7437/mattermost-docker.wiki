@@ -57,7 +57,22 @@ pg_dump -h {DB_HOST} -U {DB_USERNAME} -W -F t {DB_NAME} > /path/to/your/file/dum
 pg_dump -h mattermost.example.us-west-2.rds.amazonaws.com -U postgres -W -F t mattermost > dump_name.tar
 ```
 
-### 2.3. Restore Data
+### 2.3. Transfer the dump.tar through S3
+#### 2.3.1 Install awscli
+```
+apt-get install python3-pip -y
+pip3 install awscli --upgrade --user
+```
+
+#### 2.3.2 Upload dump on S3
+```
+aws --version
+aws s3 cp dump_name.tar s3://postgre-mig-test/
+```
+
+![image](https://user-images.githubusercontent.com/10592694/74414241-5d870200-4e84-11ea-9366-80f746c9b6cf.png)
+
+### 2.4. Restore Data
 ```
 pg_restore -h {DB_HOST} -d {DB_NAME} /path/to/your/file/dump_name.tar -W -c -U {DB_USER_NAME}
 
