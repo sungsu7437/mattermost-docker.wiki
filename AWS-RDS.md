@@ -60,8 +60,8 @@ pg_dump -h mattermost.example.us-west-2.rds.amazonaws.com -U postgres -W -F t ma
 ### 2.3. Transfer the dump.tar through S3
 #### 2.3.1 Install awscli
 ```
-apt-get install python3-pip -y
-pip3 install awscli --upgrade --user
+sudo apt-get install python3-pip -y
+sudo pip3 install awscli --upgrade --user
 ```
 
 #### 2.3.2 Upload dump on S3
