@@ -52,5 +52,4 @@ pg_dump -h mattermost.example.us-west-2.rds.amazonaws.com -U postgres -W -F t ma
 pg_restore -h {DB_HOST} -d {DB_NAME} /path/to/your/file/dump_name.tar -W -c -U {DB_USER_NAME}
 
 pg_restore -h mattermost.example.us-west-2.rds.amazonaws.com -d mattermost dump_name.tar -W -c -U postgres
-
 ```
