@@ -74,6 +74,8 @@ aws s3 cp dump_name.tar s3://postgre-mig-test/
 
 ### 2.4. Restore Data
 ```
+aws s3 cp s3://postgre-mig-test/dump_name.tar dump_name.tar
+
 pg_restore -h {DB_HOST} -d {DB_NAME} /path/to/your/file/dump_name.tar -W -c -U {DB_USER_NAME}
 
 pg_restore -h mattermost.example.us-west-2.rds.amazonaws.com -d mattermost dump_name.tar -W -c -U postgres
