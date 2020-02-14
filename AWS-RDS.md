@@ -67,7 +67,7 @@ sudo pip3 install awscli --upgrade --user
 #### 2.3.2 Upload dump on S3
 ```
 aws --version
-aws s3 cp dump_name.tar s3://postgre-mig-test/
+aws s3 cp dump_name.tar s3://your_bucket/
 ```
 
 ![image](https://user-images.githubusercontent.com/10592694/74414241-5d870200-4e84-11ea-9366-80f746c9b6cf.png)
@@ -78,7 +78,7 @@ aws s3 cp dump_name.tar s3://postgre-mig-test/
 ### 2.4. Restore Data
 **You have to connect mattermost first to create tables, after then restore the DB**
 ```
-aws s3 cp s3://postgre-mig-test/dump_name.tar dump_name.tar
+aws s3 cp s3://your_bucket/dump_name.tar dump_name.tar
 
 pg_restore -h {DB_HOST} -d {DB_NAME} /path/to/your/file/dump_name.tar -W -n public -c -U {DB_USER_NAME}
 
