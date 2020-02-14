@@ -72,6 +72,9 @@ aws s3 cp dump_name.tar s3://postgre-mig-test/
 
 ![image](https://user-images.githubusercontent.com/10592694/74414241-5d870200-4e84-11ea-9366-80f746c9b6cf.png)
 
+### 2.3.3 Set it as public
+![image](https://user-images.githubusercontent.com/10592694/74496330-b2c32200-4f1d-11ea-8303-bfdf22e5dac5.png)
+
 ### 2.4. Restore Data
 **You have to connect mattermost first to create tables, after then restore the DB**
 ```
