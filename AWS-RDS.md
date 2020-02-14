@@ -73,6 +73,7 @@ aws s3 cp dump_name.tar s3://postgre-mig-test/
 ![image](https://user-images.githubusercontent.com/10592694/74414241-5d870200-4e84-11ea-9366-80f746c9b6cf.png)
 
 ### 2.4. Restore Data
+**You have to connecto mattermost first to create tables, after then restore the DB**
 ```
 aws s3 cp s3://postgre-mig-test/dump_name.tar dump_name.tar
 
