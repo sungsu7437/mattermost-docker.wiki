@@ -1,7 +1,16 @@
 # 
 
 ## 0. Setting config.json file
-### 0.1. Export parameters 
+### 0.1. Download mattermost
+```
+mkdir /mattermost
+cd /mattermost
+wget https://releases.mattermost.com/5.14.2/mattermost-5.14.2-linux-amd64.tar.gz
+tar xvf mattermost-5.14.2-linux-amd64.tar.gz
+rm -f mattermost-5.14.2-linux-amd64.tar.gz
+```
+
+### 0.2. Export parameters 
 ```
 export DB_HOST=mattermost-exmaple.rds.amazonaws.com
 export DB_PORT=5432
@@ -17,7 +26,7 @@ export MM_AMAZON_S3_REGION=us-west-2
 export MM_AMAZON_S3_SECRET_ACCESS_KEY=YOUR_SECRET_ACCESS_KEY
 ```
 
-### 0.2. Create following shell script file
+### 0.3. Create following shell script file
 ```
 #!/bin/sh
 # Function to generate a random salt
