@@ -87,8 +87,9 @@ pip3 install awscli --upgrade --user
 ```
 
 
-### 0.3. Run shell script and upload file to S3
+### 0.3. Run shell script and upload config.json to S3
 ```
+./run.sh
 aws s3 cp /mattermost/mattermost/config/config.json s3://your_bucket/config.json
 ```
 
