@@ -97,7 +97,6 @@ aws s3 cp /mattermost/mattermost/config/config.json s3://your_bucket/config.json
 
 ### 1.1. Create IAM Role for EC2 to access S3 and attach IAM role when you creating the instance
 ![image](https://user-images.githubusercontent.com/10592694/74502960-b57c4200-4f32-11ea-844a-9402ba31234b.png)
-![image](https://user-images.githubusercontent.com/10592694/74503040-fecc9180-4f32-11ea-83db-3747689779ae.png)
 
 ### 1.2. Create instance with following userdata
 ```
