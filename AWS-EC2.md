@@ -10,7 +10,7 @@ tar xvf mattermost-5.14.2-linux-amd64.tar.gz
 rm -f mattermost-5.14.2-linux-amd64.tar.gz
 ```
 
-### 0.2. Export parameters 
+### 0.2. Export parameters (S3_ACCESS_KEY_ID should be the user you [created](https://github.com/sungsu7437/mattermost-docker/wiki/AWS-S3-Bucket))
 ```
 export DB_HOST=mattermost-exmaple.rds.amazonaws.com
 export DB_PORT=5432
