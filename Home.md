@@ -9,8 +9,10 @@ https://docs.mattermost.com/deployment/scaling.html
 2. Setting database layer with [AWS RDS](https://github.com/sungsu7437/mattermost-docker/wiki/AWS-RDS)
 3. Setting app layer with [AWS Elastic Beanstalk](https://github.com/sungsu7437/mattermost-docker/wiki/AWS-Elastic-Beanstalk)  **(You can check parameters from Amazon ECS - TASK Definitions)**
 or [AWS EC2](https://github.com/sungsu7437/mattermost-docker/wiki/AWS-EC2)
-4. Setting [Mattermost](https://github.com/sungsu7437/mattermost-docker/wiki/Mattermost)
-5. Setting email service with [AWS SES](https://github.com/sungsu7437/mattermost-docker/wiki/AWS-SES)
+4. Setting [Mattermost](https://github.com/sungsu7437/mattermost-docker/wiki/Mattermost) 
+
+~~5. Setting email service with [AWS SES](https://github.com/sungsu7437/mattermost-docker/wiki/AWS-SES)~~
+
 6. Integrating [Google Calendar](https://github.com/sungsu7437/mattermost-docker/wiki/Google-Calendar) with GAS(Google Application Script), webhook
 7. Integrating [Gmail](https://github.com/sungsu7437/mattermost-docker/wiki/Gmail-Integration) with cloud pub/sub, GAS, webhook
 
